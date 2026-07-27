@@ -1,6 +1,6 @@
 import axios from 'axios';
 
-const API_URL = '/api/transactions';
+const API_URL = 'https://budget-maintanance.onrender.com/api/transactions';
 
 export const getTransactions = (params) => {
   return axios.get(API_URL, { params });
